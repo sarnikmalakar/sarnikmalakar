@@ -4,14 +4,7 @@
 
 I build production-grade AI systems and high-throughput backend infrastructure—bridging the gap between messy real-world enterprise environments and bare-metal performance. Whether deploying multi-agent workflows with strict governance guardrails or writing lock-free C++20 inference runtimes, I focus on shipping reliable, low-latency software that holds up under production constraints.
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/sarnik-malakar" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-sarnik--malakar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:sarnikmalakar@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-sarnikmalakar%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-</p>
+[LinkedIn](https://www.linkedin.com/in/sarnik-malakar) · [sarnikmalakar@gmail.com](mailto:sarnikmalakar@gmail.com)
 ---
 
 ### 🏆 Highlights & Credentials
