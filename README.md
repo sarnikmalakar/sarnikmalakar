@@ -9,32 +9,6 @@ I build production-grade AI systems and high-throughput backend infrastructure�
 
 ---
 
-### 🚀 What I Build & Solve (FDE Focus)
-
-* **Production AI & Agentic Orchestration:** Architecting multi-agent workflows, MCP tool integrations, and real-time voice/text pipelines with deterministic guardrails, schema validation, and full observability.
-* **Enterprise Integration & Reliability:** Shipping event-driven automations, hierarchical rate limiting, multi-tenant sandboxes, and centralized audit logging in complex customer environments.
-* **Systems & Inference Performance:** Eliminating bottlenecks from the application layer down to the CPU—optimizing TTFT/TPOT, lock-free shared-memory IPC, cache locality, and database query paths.
-
----
-
-### 🛠️ Featured Engineering Work
-
-#### **AI Infrastructure & Governance**
-* **[Agent-Forge](https://github.com/sarnikmalakar/Agent-Forge)** — *Multi-Agent Orchestration Platform*
-  * Built a dynamic orchestration engine using **LangGraph**, **AutoGen**, and **MCP** for collaborative agent workflows and reusable tool registries.
-  * Implemented real-time execution streaming and persistent tracing for token usage, cost, latency, and guardrail outcomes (`Python`, `FastAPI`, `Docker`).
-* **[Anvil](https://github.com/sarnikmalakar)** — *AI Agent Governance & Security Layer*
-  * Engineered a framework-agnostic runtime security proxy enforcing tool permissions, execution sequences, prompt-injection scanning, and strict Pydantic schema validation before external tool invocation (`Python`, `FastAPI`, `Pytest`).
-
-#### **Low-Latency Systems & Inference Runtimes**
-* **[InfernoPD](https://github.com/sarnikmalakar)** — *Disaggregated LLM Inference Runtime*
-  * Prototyped a Linux/x86-64 **C++20** multi-process runtime separating prefill and decode workers via versioned POSIX shared-memory SPSC rings (`release`/`acquire` atomics) and a 1-GiB lock-free paged KV arena.
-  * Wrote AVX2/FMA GEMV and cache-tiled GEMM kernels benchmarked with a seeded Poisson open-loop load generator measuring TTFT/TPOT and joint-SLO goodput.
-* **[Nano-Fence](https://github.com/sarnikmalakar/Nano-Fence)** — *Microarchitectural Subsystem Evaluator*
-  * Built a deterministic **C++20 / x86-64 Assembly** benchmarking harness (`LFENCE+RDTSC`) reducing measurement overhead by **4.9×** (162 → 33 cycles) to profile L1/L2/L3/DRAM latency and 2 MiB TLB thrashing penalties.
-
----
-
 ### 🏆 Highlights & Credentials
 
 * **ICPC 2026 Online Challenge (powered by Huawei):** Ranked in the **Top 2.71% globally** out of 33,953+ participants.
