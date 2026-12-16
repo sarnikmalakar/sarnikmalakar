@@ -6,10 +6,10 @@ I build production-grade AI systems and high-throughput backend infrastructureâ€
 
 <p align="left">
   <a href="https://www.linkedin.com/in/sarnik-malakar" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-sarnik--malakar-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:sarnikmalakar@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-sarnikmalakar%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail" />
+    <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
 ---
