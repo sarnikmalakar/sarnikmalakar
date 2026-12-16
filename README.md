@@ -12,7 +12,6 @@ I build production-grade AI systems and high-throughput backend infrastructureâ€
     <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
----
 
 ### ğŸ† Highlights & Credentials
 
